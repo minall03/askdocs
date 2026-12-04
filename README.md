@@ -2,7 +2,7 @@
 
 Ask questions about a set of documents. Every answer shows the section it came from, with the supporting sentences highlighted. If the documents do not cover the question, it refuses instead of guessing.
 
-**Live app:** _add Streamlit link_
+**Live app:** https://askdocs-nc.streamlit.app
 
 **Question:** can a small, transparent document Q&A system be trusted, meaning it answers from the text, shows its evidence and says "not covered" when it should?
 
